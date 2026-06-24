@@ -1,0 +1,22 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
+  },
+  "go.useLanguageServer": true,
+
+  "go.formatTool": "goimports",
+
+  "go.lintTool": "golangci-lint",
+
+  "go.testFlags": ["-v"],
+
+  "files.exclude": {
+    "**/.DS_Store": true
+  },
+
+  "search.exclude": {
+    "**/results/raw": true
+  }
+}

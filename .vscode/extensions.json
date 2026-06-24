@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "golang.go",
+    "eamodio.gitlens",
+    "usernamehw.errorlens",
+    "streetsidesoftware.code-spell-checker",
+    "github.vscode-github-actions",
+    "gruntfuggly.todo-tree"
+  ]
+}
