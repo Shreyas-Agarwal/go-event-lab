@@ -1,13 +1,19 @@
-.PHONY: fmt lint test benchmark
+.PHONY: fmt lint test benchmark clean
 
 fmt:
-	goimports -w .
+go fmt ./...
 
 lint:
-	golangci-lint run
+golangci-lint run
 
 test:
-	go test ./... -v
+go test ./... -v
 
 benchmark:
-	go test ./... -bench=. -benchmem
+go test ./... -bench=. -benchmem
+
+clean:
+rm -rf bin/
+rm -f *.prof
+rm -f *.pprof
+rm -f coverage.out

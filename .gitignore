@@ -1,0 +1,66 @@
+# Binaries
+
+bin/
+dist/
+build/
+
+# Coverage
+
+coverage.out
+coverage.html
+
+# Profiling
+
+*.prof
+*.pprof
+cpu.prof
+mem.prof
+trace.out
+
+# Benchmark Results
+
+results/raw/*
+results/reports/*
+
+!results/raw/.gitkeep
+!results/reports/.gitkeep
+
+# Go
+
+vendor/
+
+# IDE
+
+.vscode/settings.json
+.idea/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Temporary
+
+tmp/
+temp/
+
+# Environment
+
+.env
+.env.*
+
+# Test Artifacts
+
+*.test
+
+# Mise
+
+.mise.local.toml
+
+# Generated Research Artifacts
+
+research/generated/
