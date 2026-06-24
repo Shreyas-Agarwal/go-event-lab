@@ -1,11 +1,25 @@
-version: "2"
-
-linters:
-    enable:
-        - govet
-        - staticcheck
-        - ineffassign
-        - unused
-
 run:
     timeout: 5m
+    issues-exit-code: 1
+    tests: true
+
+linters:
+    disable-all: true
+    enable:
+        - errcheck # Checks for unhandled errors (Crucial in Go)
+        - gosimple # Specializes in simplifying code structures
+        - govet # Standard reports on suspicious constraints
+        - ineffassign # Detects ineffective assignments
+        - staticcheck # Advanced state-of-the-art bugs detector
+        - unused # Finds unused code constants, variables, types
+        - govnd # Enforces zero configuration naming rules
+        - prealloc # Warns when slice allocations can be pre-determined (Memory Saver)
+        - gosec # Inspects for structural security flaws
+        - revive
+        - nakedret
+        - bodyclose
+
+issues:
+    exclude-use-default: false
+    max-issues-per-linter: 0
+    max-same-issues: 0

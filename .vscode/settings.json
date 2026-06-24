@@ -1,22 +1,47 @@
 {
-  "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.organizeImports": "explicit",
-    "source.fixAll": "explicit"
-  },
-  "go.useLanguageServer": true,
+    "go.useLanguageServer": true,
+    "go.lintTool": "golangci-lint",
+    "go.lintFlags": ["--fast"],
 
-  "go.formatTool": "goimports",
+    "go.testFlags": ["-race"],
 
-  "go.lintTool": "golangci-lint",
+    "[go]": {
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "always",
+            "source.fixAll": "always"
+        }
+    },
 
-  "go.testFlags": ["-v"],
+    "gopls": {
+        "ui.diagnostic.staticcheck": true,
+        "ui.completion.usePlaceholders": true,
+        "ui.navigation.importShortcut": "Link",
 
-  "files.exclude": {
-    "**/.DS_Store": true
-  },
+        "staticcheck": true,
 
-  "search.exclude": {
-    "**/results/raw": true
-  }
+        "formatting.gofumpt": true,
+
+        "analyses": {
+            "assign": true,
+            "bools": true,
+            "defers": true,
+            "fieldalignment": true,
+            "nilness": true,
+            "shadow": true,
+            "unusedparams": true,
+            "unusedwrite": true,
+            "useany": true,
+            "modernize": true
+        }
+    },
+
+    "files.exclude": {
+        "**/.git": true
+    },
+
+    "search.exclude": {
+        "**/vendor": true
+    },
+    "makefile.configureOnOpen": false
 }
