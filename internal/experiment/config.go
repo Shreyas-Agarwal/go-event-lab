@@ -16,4 +16,9 @@ type Config struct {
 	QueueCapacity int
 	PayloadSize int
 	BatchSize int
+	BatchFlushInterval time.Duration
+
+	UseStaticGenerator bool
+	DisableMetrics     bool
+	DisableTimestamps  bool
 }
